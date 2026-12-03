@@ -1,0 +1,81 @@
+nohup: ignoring input
+2026-12-03 10:08:10,646 INFO run 20261203T030810Z-f43b20 mode=backfill tahun=2017..2026 spesies=['lutung_thomas']
+2026-12-03 10:08:10,646 INFO menghubungkan ke Earth Engine
+2026-12-03 10:08:23,560 INFO Earth Engine terhubung
+2026-12-03 10:08:23,605 INFO tahap gee dimulai
+2026-12-03 10:09:14,309 INFO lutung_thomas/optical 2026: chunk 1/24
+2026-12-03 10:09:47,185 INFO lutung_thomas/optical 2026: chunk 2/24
+2026-12-03 10:10:19,296 INFO lutung_thomas/optical 2026: chunk 3/24
+2026-12-03 10:10:51,327 INFO lutung_thomas/optical 2026: chunk 4/24
+2026-12-03 10:11:28,558 INFO lutung_thomas/optical 2026: chunk 5/24
+2026-12-03 10:12:11,483 INFO lutung_thomas/optical 2026: chunk 6/24
+2026-12-03 10:12:51,983 INFO lutung_thomas/optical 2026: chunk 7/24
+2026-12-03 10:13:31,096 INFO lutung_thomas/optical 2026: chunk 8/24
+2026-12-03 10:14:04,887 INFO lutung_thomas/optical 2026: chunk 9/24
+2026-12-03 10:14:45,225 INFO lutung_thomas/optical 2026: chunk 10/24
+2026-12-03 10:15:30,531 INFO lutung_thomas/optical 2026: chunk 11/24
+2026-12-03 10:16:35,130 INFO lutung_thomas/optical 2026: chunk 12/24
+2026-12-03 10:17:28,094 INFO lutung_thomas/optical 2026: chunk 13/24
+2026-12-03 10:18:14,509 INFO lutung_thomas/optical 2026: chunk 14/24
+2026-12-03 10:18:42,916 INFO lutung_thomas/optical 2026: chunk 15/24
+2026-12-03 10:19:26,982 INFO lutung_thomas/optical 2026: chunk 16/24
+2026-12-03 10:19:55,519 INFO lutung_thomas/optical 2026: chunk 17/24
+2026-12-03 10:20:23,003 INFO lutung_thomas/optical 2026: chunk 18/24
+2026-12-03 10:20:53,437 INFO lutung_thomas/optical 2026: chunk 19/24
+2026-12-03 10:21:29,598 INFO lutung_thomas/optical 2026: chunk 20/24
+2026-12-03 10:22:05,547 INFO lutung_thomas/optical 2026: chunk 21/24
+2026-12-03 10:22:41,782 INFO lutung_thomas/optical 2026: chunk 22/24
+2026-12-03 10:23:14,856 INFO lutung_thomas/optical 2026: chunk 23/24
+2026-12-03 10:23:22,911 INFO lutung_thomas/optical 2026: chunk 24/24
+2026-12-03 10:23:24,729 INFO lutung_thomas/forest 2026: di luar cakupan sumber, dilewati
+2026-12-03 10:23:33,584 INFO lutung_thomas/pop 2026: chunk 1/24
+2026-12-03 10:23:39,647 INFO lutung_thomas/pop 2026: chunk 2/24
+2026-12-03 10:23:49,261 INFO lutung_thomas/pop 2026: chunk 3/24
+2026-12-03 10:23:55,723 INFO lutung_thomas/pop 2026: chunk 4/24
+2026-12-03 10:24:04,639 INFO lutung_thomas/pop 2026: chunk 5/24
+2026-12-03 10:24:12,223 INFO lutung_thomas/pop 2026: chunk 6/24
+2026-12-03 10:24:19,979 INFO lutung_thomas/pop 2026: chunk 7/24
+2026-12-03 10:24:29,493 INFO lutung_thomas/pop 2026: chunk 8/24
+2026-12-03 10:24:40,635 INFO lutung_thomas/pop 2026: chunk 9/24
+2026-12-03 10:24:47,530 INFO lutung_thomas/pop 2026: chunk 10/24
+2026-12-03 10:24:58,363 INFO lutung_thomas/pop 2026: chunk 11/24
+2026-12-03 10:25:06,896 INFO lutung_thomas/pop 2026: chunk 12/24
+2026-12-03 10:25:14,971 INFO lutung_thomas/pop 2026: chunk 13/24
+2026-12-03 10:25:22,173 INFO lutung_thomas/pop 2026: chunk 14/24
+2026-12-03 10:25:29,519 INFO lutung_thomas/pop 2026: chunk 15/24
+2026-12-03 10:25:36,861 INFO lutung_thomas/pop 2026: chunk 16/24
+2026-12-03 10:25:42,857 INFO lutung_thomas/pop 2026: chunk 17/24
+2026-12-03 10:25:49,449 INFO lutung_thomas/pop 2026: chunk 18/24
+2026-12-03 10:25:55,879 INFO lutung_thomas/pop 2026: chunk 19/24
+2026-12-03 10:26:02,254 INFO lutung_thomas/pop 2026: chunk 20/24
+2026-12-03 10:26:08,096 INFO lutung_thomas/pop 2026: chunk 21/24
+2026-12-03 10:26:13,823 INFO lutung_thomas/pop 2026: chunk 22/24
+2026-12-03 10:26:20,501 INFO lutung_thomas/pop 2026: chunk 23/24
+2026-12-03 10:26:22,932 INFO lutung_thomas/pop 2026: chunk 24/24
+2026-12-03 10:26:24,119 INFO lutung_thomas/nightlight 2026: di luar cakupan sumber, dilewati
+2026-12-03 10:26:29,085 INFO lutung_thomas/climate 2026: chunk 1/24
+2026-12-03 10:26:29,086 INFO lutung_thomas/climate 2026: chunk 2/24
+2026-12-03 10:26:29,086 INFO lutung_thomas/climate 2026: chunk 3/24
+2026-12-03 10:26:29,087 INFO lutung_thomas/climate 2026: chunk 4/24
+2026-12-03 10:26:29,087 INFO lutung_thomas/climate 2026: chunk 5/24
+2026-12-03 10:26:29,088 INFO lutung_thomas/climate 2026: chunk 6/24
+2026-12-03 10:26:29,089 INFO lutung_thomas/climate 2026: chunk 7/24
+2026-12-03 10:26:29,089 INFO lutung_thomas/climate 2026: chunk 8/24
+2026-12-03 10:26:29,090 INFO lutung_thomas/climate 2026: chunk 9/24
+2026-12-03 10:26:29,091 INFO lutung_thomas/climate 2026: chunk 10/24
+2026-12-03 10:26:29,091 INFO lutung_thomas/climate 2026: chunk 11/24
+2026-12-03 10:26:29,092 INFO lutung_thomas/climate 2026: chunk 12/24
+2026-12-03 10:26:29,093 INFO lutung_thomas/climate 2026: chunk 13/24
+2026-12-03 10:26:29,093 INFO lutung_thomas/climate 2026: chunk 14/24
+2026-12-03 10:26:29,094 INFO lutung_thomas/climate 2026: chunk 15/24
+2026-12-03 10:26:29,095 INFO lutung_thomas/climate 2026: chunk 16/24
+2026-12-03 10:26:29,095 INFO lutung_thomas/climate 2026: chunk 17/24
+2026-12-03 10:26:29,096 INFO lutung_thomas/climate 2026: chunk 18/24
+2026-12-03 10:26:29,097 INFO lutung_thomas/climate 2026: chunk 19/24
+2026-12-03 10:26:29,098 INFO lutung_thomas/climate 2026: chunk 20/24
+2026-12-03 10:26:29,099 INFO lutung_thomas/climate 2026: chunk 21/24
+2026-12-03 10:26:29,100 INFO lutung_thomas/climate 2026: chunk 22/24
+2026-12-03 10:26:29,101 INFO lutung_thomas/climate 2026: chunk 23/24
+2026-12-03 10:26:29,102 INFO lutung_thomas/climate 2026: chunk 24/24
+2026-12-03 10:26:29,127 INFO tahap gee selesai dalam 1086 detik
+2026-12-03 10:26:29,127 INFO run 20261203T030810Z-f43b20 selesai

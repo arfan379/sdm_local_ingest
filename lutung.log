@@ -1,0 +1,15 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/admindata/Downloads/sdm_local_ingestion/sdm_local/sdm_ingest/__main__.py", line 3, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/admindata/Downloads/sdm_local_ingestion/sdm_local/sdm_ingest/cli.py", line 99, in main
+    return run_pipeline(
+           ^^^^^^^^^^^^^
+  File "/home/admindata/Downloads/sdm_local_ingestion/sdm_local/sdm_ingest/pipeline.py", line 16, in run_pipeline
+    from . import aoi_grid, gbif, gee_features, gold as gold_mod, osm, probe, publish as publish_mod, quality
+  File "/home/admindata/Downloads/sdm_local_ingestion/sdm_local/sdm_ingest/osm.py", line 15, in <module>
+    from .utils import get_logger, merge_species_rows, read_csv_typed, retry, utcnow_iso, write_csv_atomic
+ImportError: cannot import name 'merge_species_rows' from 'sdm_ingest.utils' (/home/admindata/Downloads/sdm_local_ingestion/sdm_local/sdm_ingest/utils.py)
